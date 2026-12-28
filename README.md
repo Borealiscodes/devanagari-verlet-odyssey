@@ -22,13 +22,14 @@ If neither default Linux font stacks nor commercial LLMs can be trusted to prese
 
 ## 📜 Language vs. Script vs. Transliteration: Sanskrit, Devanagari & Latin IAST
 
-A common blind spot in software—and AI summarization—is treating **Sanskrit**, **Devanagari**, and **Latin IAST** as interchangeable formats of the same text. They are three distinct layers:
+A common blind spot in software design—and AI summarization—is treating **Sanskrit**, **Devanagari**, and **Latin IAST** as interchangeable encodings of the same text. In reality, they represent three distinct linguistic and cultural layers:
 
 | Layer | What It Is | Example (*Peace / Stillness*) | What Gets Lost When Substituted |
 | :--- | :--- | :--- | :--- |
-| **Sanskrit** (*Saṃskṛtam* / संस्कृतम्) | **The Spoken & Classical Language** — An ancient Indo-Aryan language with precise phonetic articulatory rules (*Śikṣā*) and rich philosophical vocabulary. | Spoken phonemes: `/ɕɑːn.t̪ɐ/` | Audio, prosody, and semantic nuance are lost when reduced to silent text. |
-| **Devanagari** (देवनागरी) | **The Abugida Writing System** — A syllabic alphabet where consonants carry an inherent vowel (`a`), modifiers (*mātrās*) wrap around stems, clusters fuse into ligatures (*saṃyuktākṣara*), and words hang from a top headline bar (*śirorekhā*). | **शान्त** (`श` + `ा` + `न्` + `त`) | Spatial architecture, stroke flow, ligature topology, and visual cultural lineage vanish when replaced by Latin letters. |
-| **Latin IAST** (*International Alphabet of Sanskrit Transliteration*) | **An Academic Phonetic Bridge** — A 19th/20th-century Romanized notation using diacritics (`ā`, `ṛ`, `ṅ`, `ś`, `ṣ`) so Western scholars can pronounce Sanskrit without reading Indian scripts. | ***Śānta*** | Helpful as a pronunciation aid, **not a replacement** for the script itself. Treating IAST as "good enough" erases the living visual orthography. |
+| **Sanskrit** (*Saṃskṛtam* / संस्कृतम्) | **The Classical Language** — A classical South Asian language rooted in a living oral and literary tradition, governed by precise articulatory phonetics (*Śikṣā*) and deep philosophical nuance. | Spoken realization: `/ɕɑːn.t̪ɐ/` | Oral cadence, metered prosody, and semantic depth are flattened when treated as plain string tokens. |
+| **Devanagari** (देवनागरी) | **The Primary Abugida Script** — A South Asian syllabic writing system in which consonants carry an inherent vowel (`a`), vowel signs (*mātrās*) orbit consonant stems, clusters fuse into conjunct ligatures (*saṃyuktākṣara*), and syllables suspend from a continuous top line (*śirorekhā*). | **शान्त** (`श` + `ा` + `न्` + `त`) | Spatial architecture, conjunct topology, scribal aesthetics, and living South Asian orthographic heritage vanish when collapsed into ASCII or Latin characters. |
+| **Latin IAST** (*International Alphabet of Sanskrit Transliteration*) | **A Scholarly Romanization Standard** — A 19th- and 20th-century diacritical mapping (`ā`, `ṛ`, `ṅ`, `ś`, `ṣ`) created for cross-linguistic indexing and academic reference across non-Indic publishing systems. | ***Śānta*** | Useful as a cross-script reference key, **never a substitute** for native orthography. Treating IAST as "equivalent" erases a primary script in favor of a colonial-era typographic compromise. |
+
 
 ---
 
