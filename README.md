@@ -4,6 +4,12 @@
 > *Active coding is intentionally paused while the maintainer practices **actual on-paper Devanagari calligraphy** and conducts independent epistemic research before populating the repository.*  
 >
 > **Why the pause?** Using LLM assistance to scaffold cultural documentation introduces constant ethical forks—silently erasing native orthography while defaulting to a 19th-century philological voice that treats every user like a linguistics professor on a pseudo-colonial adventure. The core point of this project is tactile, contemplative creative coding and embodied craft, not academic semantics. Once grounded in physical brushwork on real paper, development will resume on the planned zero-float `Q16.16` Verlet ribbon physics, Celestial Brush stroke recognition, `WCAG-AAA` Washi/Slate modes, and `<= 780 Hz` WebAudio soundscape.### 🌍 Beyond a Single Print Default: Multi-Script Horizons
+### 🔗 Further Reading & Open-Source Script Tools
+
+* **Learn Sanskrit & Devanagari:** [`codefordharma/awesome-sanskrit`](https://github.com/codefordharma/awesome-sanskrit) — Curated guides, dictionaries, grammar resources, and interactive courses (including [learnsanskrit.org](https://www.learnsanskrit.org/guide/)).
+* **Primary Texts & Corpora:** [`epicfaace/awesome-sanskrit`](https://github.com/epicfaace/awesome-sanskrit) — Directory of digitized Sanskrit texts, critical editions, and morphological lexicons.
+* **Explore South Asian Scripts:** [`virtualvinodh/aksharamukha`](https://github.com/virtualvinodh/aksharamukha) — Open-source converter across 120+ South Asian/Brahmic scripts and scholarly transliteration standards (IAST, ISO-15919, SLP1), also live at [aksharamukha.com](https://www.aksharamukha.com/).
+* **Programmatic Transliteration:** [`indic-transliteration/sanscript.js`](https://github.com) — Actively maintained library for lossless conversion between Devanagari, regional scripts, and IAST.
 
 While this prototype begins with **Devanagari** (देवनागरी)—the modern print standard for Sanskrit—Sanskrit itself was historically written across diverse regional scripts throughout South Asia, including **Śāradā** (Kashmir), **Grantha** and **Malayalam** (South India), **Bengali–Assamese**, **Telugu**, and **Kannada**.
 
