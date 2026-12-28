@@ -1,7 +1,10 @@
 # 🪷 देवनागरी Verlet Odyssey (`devanagari-verlet-odyssey`)
 
-> **🚧 UNDER CONSTRUCTION — EARLY SCAFFOLDING (`v0.1.0-alpha`) 🚧**  
-> *This repository is an active, offline-first prototype in early scaffolding. Core `Q16.16` Verlet ribbon physics, Celestial Brush stroke recognition, WCAG-AAA Washi/Slate modes, and `<= 780 Hz` WebAudio chimes are currently being wired up and verified against deterministic CI gates.*
+> **⏸️ PAUSED — STEPPING BACK TO PAPER (`v0.1.0-alpha` Scaffolding)**  
+> *Active coding is intentionally paused while the maintainer practices **actual on-paper Devanagari calligraphy** and conducts independent epistemic research before populating the repository.*  
+>
+> **Why the pause?** Using LLM assistance to scaffold cultural documentation introduces constant ethical forks—silently erasing native orthography while defaulting to a 19th-century philological voice that treats every user like a linguistics professor on a pseudo-colonial adventure. The core point of this project is tactile, contemplative creative coding and embodied craft, not academic semantics. Once grounded in physical brushwork on real paper, development will resume on the planned zero-float `Q16.16` Verlet ribbon physics, Celestial Brush stroke recognition, `WCAG-AAA` Washi/Slate modes, and `<= 780 Hz` WebAudio soundscape.
+
 
 **A zero-dependency, zero-float (`FP_OPS = 0`) cosmic traversal and Celestial Brush calligraphy studio for learning to trace Devanagari script—uniting the 14-segment Verlet ribbon physics of [`Cosmic-Ballet-Traversal`](https://github.com), the multi-stroke gesture & `<= 780 Hz` folk engine of [`Zen-Shodo-Koan-Brush-Sanctuary`](https://github.com), and the velocity-tapered bristle & *washi* craft of [`Okami-Shodo-Enso-Canvas`](https://github.com).**
 
